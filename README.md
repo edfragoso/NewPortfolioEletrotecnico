@@ -11,21 +11,24 @@
 ---
 
 ## 👨‍🔧 Sobre mim
+Profissional da área elétrica, com mais de 20 anos de experiência em instalações e manutenção elétrica industrial, movido pelo interesse em tecnologia, inovação e desenvolvimento de soluções.
 
-Profissional da área elétrica, com mais de 20 anos de experiência em instalações e manutenção elétrica industrial, atuando em ambientes industriais, sistemas elétricos, máquinas e equipamentos.
+Tenho especial interesse na integração entre **sistemas elétricos, automação, desenvolvimento de software e tecnologias de comunicação**, explorando as possibilidades de conectar o mundo físico ao digital.
 
-Minha trajetória profissional é marcada pela experiência prática, resolução de problemas, análise de falhas e busca contínua pelo aprimoramento técnico.
+Busco unir minha experiência prática em elétrica com habilidades em desenvolvimento de aplicações, programação, comunicação de redes e tecnologias web, criando soluções que vão além das aplicações convencionais.
 
-Atualmente, estou ampliando meus conhecimentos por meio da formação em **Eletrotécnica**, direcionando meu desenvolvimento profissional também para áreas como:
+Minha área de interesse envolve:
 
-- Sistemas de Proteção, Controle e Supervisão (SPCS).
-- Subestações de energia elétrica.
-- Automação industrial.
-- Comissionamento e ensaios elétricos.
-- Proteção e controle de sistemas elétricos.
-- Comunicação e integração de dispositivos.
+- **Sistemas elétricos:** instalações, manutenção, distribuição, proteção e controle.
+- **Automação:** controle de processos, dispositivos inteligentes e integração de sistemas.
+- **Desenvolvimento de software:** criação de aplicações, lógica de programação e arquitetura de sistemas.
+- **Comunicação de redes:** protocolos, integração de dispositivos e comunicação entre equipamentos.
+- **Tecnologias web:** desenvolvimento de interfaces, aplicações web e sistemas de supervisão.
+- **Internet das Coisas (IoT):** integração entre sensores, controladores, equipamentos e aplicações digitais.
 
-Meu objetivo é integrar a experiência adquirida em campo com novas tecnologias e conhecimentos técnicos, ampliando minha atuação no setor elétrico.
+Acredito que a convergência entre essas tecnologias abre possibilidades para desenvolver sistemas mais inteligentes, conectados e eficientes.
+
+**Meu objetivo é transformar conhecimento técnico em soluções práticas, integrando engenharia elétrica e desenvolvimento tecnológico.**
 
 ## ⚙️ Competências Técnicas
 
@@ -49,20 +52,19 @@ Meu objetivo é integrar a experiência adquirida em campo com novas tecnologias
 - Fundamentos de CLP e lógica Ladder.
 - Comandos e acionamentos elétricos.
 - Fundamentos de comunicação industrial.
-- TCP/IP, HTTP e modelo OSI.
 - Desenvolvimento de projetos técnicos.
+- TCP/IP, HTTP.
+- Desenvolvimento Web
 
 ## 🎓 Formação e qualificações
 
 **Formação técnica**
-- Eletrotécnica — em andamento.
+- Eletrotécnica
 
 **Cursos e capacitações**
-- Instalações Elétricas — SENAI-RS.
 - NR10 — Segurança em Instalações e Serviços em Eletricidade.
 - NR10 SEP — Sistema Elétrico de Potência.
-- NR35 — Trabalho em Altura.
-- PTA — Plataforma de Trabalho Aéreo.
+- SPCS - Em andamento...
 
 ## 🛠️ Projetos e aplicações
 
@@ -99,8 +101,8 @@ Tenho especial interesse em oportunidades que proporcionem desenvolvimento profi
 
 Estou aberto a oportunidades profissionais, parcerias e conexões relacionadas ao setor elétrico.
 
-- **LinkedIn:** [Adicionar perfil]
-- **E-mail:** [Adicionar e-mail]
+- **LinkedIn:** [https://www.linkedin.com/in/ednilsonfragoso/]
+- **E-mail:** [ednilson.fragoso@hotmail.com]
 - **Localização:** Rio Grande do Sul — Brasil.
 
 ---
