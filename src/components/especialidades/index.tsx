@@ -13,7 +13,7 @@ export function Specialties() {
   const { title, items } = portfolioData.specialties;
 
   return (
-    <S.SpecialtiesContainer>
+    <S.SpecialtiesContainer id="especialidades">
       <S.SectionTitle>{title}</S.SectionTitle>
       <S.Grid>
         {items.map((item) => {
