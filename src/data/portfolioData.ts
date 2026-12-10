@@ -1,8 +1,7 @@
-//
+
 export const portfolioData = {
   header: {
     initials: "EF",
-    //icon: "zap",
     name: "EDNILSON FRAGOSO",
   },
   hero: {
@@ -10,14 +9,11 @@ export const portfolioData = {
     title: "Experiência técnica aplicada à realidade industrial.",
     subtitle: "Comandos elétricos, força, controle e manutenção de máquinas e equipamentos.",
     imageDescription: "Fotografia profissional real do técnico junto ao painel elétrico",
-    // Para testar agora, deixe vazio. Depois coloque o caminho da imagem: '/src/assets/foto.jpg'
-    imageUrl: "/Image2.jpeg", 
+    imageUrl: "/painel-eletrico.jpeg",
   },
   tabs: [
-    { id: "trajetoria", label: "MINHA TRAJETÓRIA", active: false
-
-     },
-    { id: "projetos", label: "PROJETOS TÉCNICOS", active: false },
+    { id: "trajetoria", label: "MINHA TRAJETÓRIA" },
+    { id: "projetos", label: "PROJETOS TÉCNICOS" },
   ],
   specialties: {
     title: "Áreas de especialidade",
@@ -32,5 +28,39 @@ export const portfolioData = {
     title: "Experiência que faz a diferença.",
     years: "20+ anos",
     description: "Experiência profissional em elétrica e manutenção industrial.",
+  },
+  projects: {
+    title: "Projetos Técnicos",
+    subtitle: "Seleção de trabalhos realizados em ambiente industrial.",
+    items: [
+      {
+        id: "p1",
+        title: "Painel de Comando para Prensa Hidráulica",
+        description: "Montagem completa de painel com CLP, botoeiras e sinalização de segurança.",
+        imageUrl: "", // deixe vazio para placeholder
+        tags: ["CLP", "Comandos", "Segurança"],
+      },
+      {
+        id: "p2",
+        title: "Modernização de Linha de Envase",
+        description: "Substituição de sistema de partida direta por inversores de frequência.",
+        imageUrl: "",
+        tags: ["Inversores", "Automação"],
+      },
+      {
+        id: "p3",
+        title: "Manutenção Preventiva em Subestação",
+        description: "Inspeção termográfica e ajuste de proteções em subestação de 500 kVA.",
+        imageUrl: "",
+        tags: ["Subestação", "Termografia"],
+      },
+      {
+        id: "p4",
+        title: "Diagrama Elétrico Unifilar",
+        description: "Elaboração de diagrama unifilar completo para ampliação fabril.",
+        imageUrl: "",
+        tags: ["Diagramas", "Projeto"],
+      },
+    ],
   },
 };
