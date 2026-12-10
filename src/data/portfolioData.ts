@@ -2,6 +2,7 @@
 export const portfolioData = {
   header: {
     initials: "EF",
+    //icon: "zap",
     name: "EDNILSON FRAGOSO",
   },
   hero: {
@@ -10,10 +11,12 @@ export const portfolioData = {
     subtitle: "Comandos elétricos, força, controle e manutenção de máquinas e equipamentos.",
     imageDescription: "Fotografia profissional real do técnico junto ao painel elétrico",
     // Para testar agora, deixe vazio. Depois coloque o caminho da imagem: '/src/assets/foto.jpg'
-    imageUrl: "", 
+    imageUrl: "/Image2.jpeg", 
   },
   tabs: [
-    { id: "trajetoria", label: "MINHA TRAJETÓRIA", active: true },
+    { id: "trajetoria", label: "MINHA TRAJETÓRIA", active: false
+
+     },
     { id: "projetos", label: "PROJETOS TÉCNICOS", active: false },
   ],
   specialties: {
