@@ -5,7 +5,7 @@ export function Experience() {
   const { title, years, description } = portfolioData.experience;
 
   return (
-    <S.ExperienceContainer>
+    <S.ExperienceContainer id="experiencia">
       <S.Title>{title}</S.Title>
       <S.Years>{years}</S.Years>
       <S.Description>{description}</S.Description>
