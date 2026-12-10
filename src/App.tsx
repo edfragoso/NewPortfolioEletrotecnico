@@ -1,9 +1,12 @@
+
+import { useState } from 'react';
 import styled from 'styled-components';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Tabs } from './components/Tabs';
 import { Specialties } from './components/especialidades';
 import { Experience } from './components/Experience';
+import { Projects } from './components/Projects';
 
 const AppContainer = styled.div`
   max-width: 100%;
@@ -29,17 +32,32 @@ const AppContainer = styled.div`
 
 const MainContent = styled.main`
   flex: 1;
+  animation: fadeIn 0.3s ease;
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
 `;
 
 export default function App() {
+  const [activeTab, setActiveTab] = useState('trajetoria');
+
   return (
     <AppContainer>
-      <Header />
+      <Header onNavigate={setActiveTab} />
       <MainContent>
         <Hero />
-        <Tabs />
-        <Specialties />
-        <Experience />
+        <Tabs activeTab={activeTab} onChangeTab={setActiveTab} />
+
+        {activeTab === 'trajetoria' && (
+          <>
+            <Specialties />
+            <Experience />
+          </>
+        )}
+
+        {activeTab === 'projetos' && <Projects />}
       </MainContent>
     </AppContainer>
   );
