@@ -11,7 +11,17 @@ export function Header() {
         <S.Avatar>{initials}</S.Avatar>
         <S.Name>{name}</S.Name>
       </S.UserInfo>
-      <S.MenuButton>
+
+      {/* Navegação visível só no desktop */}
+      <S.DesktopNav>
+        <S.NavLink href="#trajetoria">Trajetória</S.NavLink>
+        <S.NavLink href="#especialidades">Especialidades</S.NavLink>
+        <S.NavLink href="#experiencia">Experiência</S.NavLink>
+        <S.NavLink href="#contato">Contato</S.NavLink>
+      </S.DesktopNav>
+
+      {/* Botão visível só no mobile */}
+      <S.MenuButton aria-label="Abrir menu">
         <Menu size={24} />
       </S.MenuButton>
     </S.HeaderContainer>
