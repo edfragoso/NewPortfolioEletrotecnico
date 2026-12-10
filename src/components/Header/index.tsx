@@ -1,29 +1,64 @@
-import { Menu } from 'lucide-react';
+// src/components/Header/index.tsx
+import { useState } from 'react';
+import { Menu, X } from 'lucide-react';
 import { portfolioData } from '../../data/portfolioData';
 import * as S from './styles';
 
+const navLinks = [
+  { href: '#trajetoria', label: 'Trajetória' },
+  { href: '#especialidades', label: 'Especialidades' },
+  { href: '#experiencia', label: 'Experiência' },
+  { href: '#contato', label: 'Contato' },
+];
+
 export function Header() {
   const { initials, name } = portfolioData.header;
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const toggleMenu = () => setIsMenuOpen((prev) => !prev);
+  const closeMenu = () => setIsMenuOpen(false);
 
   return (
-    <S.HeaderContainer>
-      <S.UserInfo>
-        <S.Avatar>{initials}</S.Avatar>
-        <S.Name>{name}</S.Name>
-      </S.UserInfo>
+    <>
+      <S.HeaderContainer>
+        <S.UserInfo>
+          <S.Avatar>{initials}</S.Avatar>
+          <S.Name>{name}</S.Name>
+        </S.UserInfo>
 
-      {/* Navegação visível só no desktop */}
-      <S.DesktopNav>
-        <S.NavLink href="#trajetoria">Trajetória</S.NavLink>
-        <S.NavLink href="#especialidades">Especialidades</S.NavLink>
-        <S.NavLink href="#experiencia">Experiência</S.NavLink>
-        <S.NavLink href="#contato">Contato</S.NavLink>
-      </S.DesktopNav>
+        {/* Navegação desktop */}
+        <S.DesktopNav>
+          {navLinks.map((link) => (
+            <S.NavLink key={link.href} href={link.href}>
+              {link.label}
+            </S.NavLink>
+          ))}
+        </S.DesktopNav>
 
-      {/* Botão visível só no mobile */}
-      <S.MenuButton aria-label="Abrir menu">
-        <Menu size={24} />
-      </S.MenuButton>
-    </S.HeaderContainer>
+        {/* Botão hambúrguer (mobile) */}
+        <S.MenuButton aria-label="Abrir menu" onClick={toggleMenu}>
+          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </S.MenuButton>
+      </S.HeaderContainer>
+
+      {/* Overlay + Drawer */}
+      <S.Overlay $isOpen={isMenuOpen} onClick={closeMenu} />
+
+      <S.MobileMenu $isOpen={isMenuOpen}>
+        <S.CloseButton aria-label="Fechar menu" onClick={closeMenu}>
+          <X size={22} />
+        </S.CloseButton>
+
+        {navLinks.map((link) => (
+          <S.MobileNavLink
+            key={link.href}
+            href={link.href}
+            onClick={closeMenu}
+          >
+            {link.label}
+          </S.MobileNavLink>
+        ))}
+      </S.MobileMenu>
+    </>
   );
 }
