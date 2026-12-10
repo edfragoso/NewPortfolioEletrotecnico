@@ -4,7 +4,7 @@ export const TabsContainer = styled.div`
   display: flex;
   gap: 0.75rem;
   padding: 0 1.5rem;
-  margin-bottom: 1.5rem;
+  margin: 1.5rem 0;
   flex-wrap: wrap;
 
   @media (min-width: 768px) {
@@ -21,6 +21,7 @@ export const TabButton = styled.button<{ $active: boolean }>`
   font-weight: 600;
   transition: all 0.2s ease;
   white-space: nowrap;
+  cursor: pointer;
 
   background-color: ${({ $active }) => ($active ? 'var(--accent)' : 'transparent')};
   color: ${({ $active }) => ($active ? 'var(--bg-main)' : 'var(--text-primary)')};
