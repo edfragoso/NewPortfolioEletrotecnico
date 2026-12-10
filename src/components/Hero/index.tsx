@@ -6,13 +6,17 @@ export function Hero() {
 
   return (
     <S.HeroContainer>
-      <Tag>{tag}</Tag>
+      <S.Tag>{tag}</S.Tag>
       <S.Title>{title}</S.Title>
       <S.Subtitle>{subtitle}</S.Subtitle>
-      
-      <S.ImagePlaceholder $hasImage={!!imageUrl}>
-        {!imageUrl && <span>{imageDescription}</span>}
-      </S.ImagePlaceholder>
+
+      <S.ImageWrapper>
+        {imageUrl ? (
+          <S.HeroImage src={imageUrl} alt={imageDescription} />
+        ) : (
+          <S.ImagePlaceholderText>{imageDescription}</S.ImagePlaceholderText>
+        )}
+      </S.ImageWrapper>
     </S.HeroContainer>
   );
 }
