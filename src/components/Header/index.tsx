@@ -4,19 +4,34 @@ import { Menu, X } from 'lucide-react';
 import { portfolioData } from '../../data/portfolioData';
 import * as S from './styles';
 
+interface HeaderProps {
+  onNavigate?: (tab: string) => void;
+}
+
 const navLinks = [
-  { href: '#trajetoria', label: 'Trajetória' },
+  { href: '#', label: 'Início' },
   { href: '#especialidades', label: 'Especialidades' },
   { href: '#experiencia', label: 'Experiência' },
-  { href: '#contato', label: 'Contato' },
+  { href: '#projetos', label: 'Projetos' },
 ];
 
-export function Header() {
+export function Header({ onNavigate }: HeaderProps) {
   const { initials, name } = portfolioData.header;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const toggleMenu = () => setIsMenuOpen((prev) => !prev);
   const closeMenu = () => setIsMenuOpen(false);
+
+  const handleLinkClick = (href: string) => {
+    // Antes de navegar, garante que a aba correta esteja ativa
+    if (href === '#especialidades' || href === '#experiencia') {
+      onNavigate?.('trajetoria');
+    }
+    if (href === '#projetos') {
+      onNavigate?.('projetos');
+    }
+    closeMenu();
+  };
 
   return (
     <>
@@ -29,7 +44,11 @@ export function Header() {
         {/* Navegação desktop */}
         <S.DesktopNav>
           {navLinks.map((link) => (
-            <S.NavLink key={link.href} href={link.href}>
+            <S.NavLink
+              key={link.href}
+              href={link.href}
+              onClick={() => handleLinkClick(link.href)}
+            >
               {link.label}
             </S.NavLink>
           ))}
@@ -53,7 +72,7 @@ export function Header() {
           <S.MobileNavLink
             key={link.href}
             href={link.href}
-            onClick={closeMenu}
+            onClick={() => handleLinkClick(link.href)}
           >
             {link.label}
           </S.MobileNavLink>
