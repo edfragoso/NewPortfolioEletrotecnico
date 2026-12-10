@@ -99,7 +99,7 @@ Tenho especial interesse em oportunidades que proporcionem desenvolvimento profi
 
 ## 📬 Contato
 
-Estou aberto a oportunidades profissionais, parcerias e conexões relacionadas ao setor elétrico.
+Estou aberto a oportunidades profissionais, parcerias e conexões relacionadas ao setor elétrico e ao desenvolvimento de aplicações.
 
 - **LinkedIn:** [https://www.linkedin.com/in/ednilsonfragoso/]
 - **E-mail:** [ednilson.fragoso@hotmail.com]
