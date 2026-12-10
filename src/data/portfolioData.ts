@@ -9,7 +9,7 @@ export const portfolioData = {
     title: "Experiência técnica aplicada à realidade industrial.",
     subtitle: "Comandos elétricos, força, controle e manutenção de máquinas e equipamentos.",
     imageDescription: "Fotografia profissional real do técnico junto ao painel elétrico",
-    imageUrl: "/painel-eletrico.jpeg",
+    imageUrl: "/Image2.jpeg",
   },
   tabs: [
     { id: "trajetoria", label: "MINHA TRAJETÓRIA" },
